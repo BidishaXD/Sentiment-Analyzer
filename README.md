@@ -22,7 +22,6 @@ A lightweight, real-time web application built with **Python** and **Streamlit**
 ---
 
 ## 📂 Project Structure
-```text
 sentiment-analyzer/
 ├── app.py              # Main Streamlit application (UI & logic)
 ├── utils.py            # Helper functions (Text cleaning & formatting)
